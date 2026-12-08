@@ -17,7 +17,10 @@ The Open Database License covers our database: its selection, arrangement and th
 
 ## Using the data
 
-If you publish work produced from this data, the licence's own suggested notice (s 4.3) is:
-> Contains information from Singapore sentencing data, which is made available here under the Open Database License (ODbL).
+If you publish work produced from this data, attribute it as:
+> Elefant | https://elefant.legal/
 
-Link "Singapore sentencing data" to https://github.com/elegantelefant/open-datasets and "Open Database License" to https://opendatacommons.org/licenses/odbl/1-0/.
+Under ODbL s 4.3, you may use:
+> Contains information from Singapore sentencing data (Elefant | https://elefant.legal/), which is made available here under the Open Database License (ODbL).
+
+Link "Elefant" to https://elefant.legal/, "Singapore sentencing data" to https://github.com/elegantelefant/open-datasets, and "Open Database License" to https://opendatacommons.org/licenses/odbl/1-0/.
